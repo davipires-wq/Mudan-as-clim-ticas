@@ -10,14 +10,15 @@
 
 <body>
     
-    <p>Você acertou!</p>
-    
-    <p>Aqui vai uma explicação de por que essa era a resposta correta:</p>
+    <h1>Você acertou!</h1>
+
+    <h6>Aqui vai uma explicação de por que essa era a resposta correta:</h6>
 
     <p>
         {{explicacao}}
     </p>
 
+    <img src="{{ url_for('static', filename='joia.png') }}" alt="acertou" width="360" height="227">
 
     <form action="/proxima" method="POST">
     <button type="submit">Próxima pergunta</button>
