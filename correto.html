@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mudanças climáticas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    
+    <p>Você acertou!</p>
+    
+    <p>Aqui vai uma explicação de por que essa era a resposta correta:</p>
+
+    <p>
+        {{explicacao}}
+    </p>
+
+
+    <form action="/proxima" method="POST">
+    <button type="submit">Próxima pergunta</button>
+    </form>
+
+</body>
