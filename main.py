@@ -120,7 +120,6 @@ perguntas = [
 ]
 
 
-
 @app.route('/')
 def inicio():
     session.pop("indice_pergunta", None)
@@ -141,6 +140,7 @@ def quiz():
         numero=indice + 1,
         acertos=acertos
     )
+
 
 @app.route("/proxima", methods=["POST"])
 def proxima():
@@ -165,6 +165,7 @@ def responder():
     else:
         return redirect('/incorreto')
 
+
 @app.route('/correto')
 def correto():
     indice = session['indice_pergunta']
@@ -178,7 +179,7 @@ def incorreto():
     indice = session['indice_pergunta']
     pergunta = perguntas[indice]
     
-    return render_template("incorreto.html", explicacao=pergunta["explicacao"])
+    return render_template("incorreto.html", explicacao=pergunta["explicacao"], pergunta=pergunta)
 
 
 @app.route("/fim")
