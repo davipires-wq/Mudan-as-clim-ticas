@@ -9,17 +9,18 @@
 </head>
 
 <body>
-    <p>Você errou</p>
+    <h2>Você errou</h2>
 
-    <p>A resposta correta era {{ pergunta['resposta'] }} - {{ pergunta['alternativas'][pergunta['resposta']] }}</p>
+    <h3>A resposta correta era {{ pergunta['resposta'] }} - {{ pergunta['alternativas'][pergunta['resposta']] }}</h3>
 
     <p>
         {{explicacao}}
     </p>
 
+    <img src="{{ url_for('static', filename='triste.png') }}" alt="acertou" width="200" height="165">
 
     <form action="/proxima" method="POST">
     <button type="submit">Próxima pergunta</button>
     </form>
-  
+
 </body>
