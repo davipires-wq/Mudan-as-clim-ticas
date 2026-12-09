@@ -26,11 +26,12 @@
 
         {% for letra, alternativa in pergunta.alternativas.items() %}
 
+        <ul>
             <label>
                 <input type="radio" name="resposta" value='{{ letra }}' required>
                 {{ alternativa }}
             </label>
-
+        </ul>
         {% endfor %}
 
 
