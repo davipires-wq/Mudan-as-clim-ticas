@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mudanças climáticas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+
+<body>
+
+    <h1>Parabéns!</h1>
+
+    <h6>Você concluiu o Quiz das Mudanças Climáticas!</h6>
+
+    <p style="font-size: 20px; background-color: rgba(235, 255, 53, 0.89); color:black"><strong>
+        Você acertou {{ acertos }}/10
+    </p></strong>
+
+    <h2 style="color: rgb(18, 102, 63); font-size: 20px;text-decoration: underline;"><strong>
+        Aqui está uma lista de pequenas ações individuais que pode ajudar a reduzir esse problema:
+    </h2></strong>
+
+    <ul>
+        <li>Diminuir o consumo de produtos descartáveis e optar por itens reutilizáveis</li>
+        <li>Priorizar lâmpadas de LED, que consomem menos energia</li>
+        <li>Usar transporte público em vez de veículos individuais</li>
+        <li>Optar por se locomover à pé ou usar bicicletas em trajetos curtos </li>
+        <li>Compartilhar caronas para reduzir a quantidade de veículos nas ruas</li>
+        <li>Descartar corretamente resíduos recicláveis</li>
+        <li>Plantar árvores</li>
+        <li>Cobrar políticas públicas ambientais e apoiar representantes comprometidos com a sustentabilidade.</li>
+        <li>Economizar água</li>
+        
+    </ul>
+    
+    <form action="/" method="GET">
+        <button type="submit">Voltar ao início</button>
+    </form>
+
+</body>
