@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Você sabia?</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Você sabia?</h1>
+    
+    {% if numero == 0 %}
+    <h3>Os corais sofrem com o aquecimento dos oceanos</h3>
+    
+    {% elif numero == 1 %}
+    <h3>Copenhague e o planejamento urbano sustentável</h3>
+
+    {% endif %}
+
+    <p>{{ curiosidade }}</p>
+
+    {% if numero == 0 %}
+    <img src="{{ url_for('static', filename='images/coralbranco.jpg') }}"
+        width="400" height="224">
+    <img src="{{ url_for('static', filename='images/coralbranco2.jpg') }}"
+        width="368" height="225">
+
+    {% elif numero == 1 %}
+    <img src="{{ url_for('static', filename='images/Ciclovia.jpg') }}"
+        width="441" height="308">
+    <img src="{{ url_for('static', filename='images/Windmill.jpg') }}"
+        width="510" height="320">
+
+    {% elif numero == 2 %}
+    <img src="{{ url_for('static', filename='images/des.jpg') }}"
+        width="300" height="300">
+    <img src="{{ url_for('static', filename='images/camadadeozonio.jpg') }}"
+        width="300" height="300">
+
+    {% endif %}
+
+    <form action="/proxima" method="POST">
+        <button type="submit">Conrinuar</button>
+    </form>
+
+</body>
+</html>
